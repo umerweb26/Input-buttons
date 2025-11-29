@@ -1,0 +1,147 @@
+/* ⚡ ELECTRIC NEON BACKGROUND */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  color: #e0ffe5;
+  background: radial-gradient(circle at top left, #000814, #001d3d, #003566);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+/* ✨ GLOWING HEADING */
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 3rem;
+  color: #00eaff;
+  text-shadow: 0 0 20px #00ffff, 0 0 40px #39ff14, 0 0 60px #00b4d8;
+  animation: pulseGlow 2s infinite alternate;
+}
+
+@keyframes pulseGlow {
+  from {
+    text-shadow: 0 0 25px #00ffff, 0 0 50px #39ff14;
+  }
+  to {
+    text-shadow: 0 0 40px #39ff14, 0 0 70px #00ffff;
+  }
+}
+
+/* ===== INPUT SECTION ===== */
+.input-section {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+figcaption {
+  color: #99ffd5;
+  font-style: italic;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* ===== BOX BASE STYLE ===== */
+.input-box {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 80px;
+  width: max-content;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 18px;
+  transition: all 0.4s ease;
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 15px rgba(0, 255, 255, 0.05),
+              0 4px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* 🎨 BOX COLORS */
+.radio-box {
+  background: linear-gradient(145deg, #001d3d, #003566);
+}
+.checkbox-box {
+  background: linear-gradient(145deg, #003b1b, #005f2f);
+}
+.text-box {
+  background: linear-gradient(145deg, #002952, #004b8d);
+}
+.button-box {
+  background: linear-gradient(145deg, #001d3d, #003f6f);
+}
+
+/* 🌀 RADIO BOX HOVER */
+.radio-box:hover {
+  background: linear-gradient(145deg, #00417d, #0077b6);
+  box-shadow: 0 0 25px #00eaff, 0 0 15px #39ff14 inset;
+  transform: translateY(-3px);
+}
+
+/* ✅ CHECKBOX ACTIVE */
+.checkbox-box:active {
+  border-radius: 40px;
+  background: linear-gradient(145deg, #007f3b, #00b75d);
+  box-shadow: 0 0 25px #39ff14, inset 0 0 10px rgba(255, 255, 255, 0.1);
+  transform: scale(0.97);
+}
+
+/* 💡 TEXT BOX FOCUS */
+.text-box input:focus {
+  color: #ccff90;
+  font-weight: bold;
+  border: 2px solid #39ff14;
+  outline: none;
+  background-color: rgba(0, 60, 100, 0.6);
+  box-shadow: 0 0 25px #00ffff, 0 0 35px #39ff14;
+  transform: scale(1.05);
+}
+
+/* ⚙️ BUTTON STYLE */
+button {
+  font-size: 20px;
+  cursor: pointer;
+  padding: 12px 32px;
+  border: 1px solid #00ffaa80;
+  border-radius: 12px;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #00b4d8, #39ff14);
+  box-shadow: 0 6px 20px rgba(0, 255, 255, 0.25);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #39ff14, #00eaff);
+  box-shadow: 0 0 30px #39ff14, 0 0 60px #00ffff;
+  transform: translateY(-3px) scale(1.03);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 0 25px #00ffaa inset;
+}
+
+/* 🧩 CHECKED STATES */
+input[type="checkbox"]:checked {
+  accent-color: #39ff14;
+  transform: scale(1.15);
+  transition: transform 0.2s ease;
+}
+
+input[type="radio"]:checked {
+  accent-color: #00eaff;
+}
+
+/* ⚡ HR */
+hr {
+  width: 80%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 25px auto;
+  box-shadow: 0 0 8px #00eaff;
+}
